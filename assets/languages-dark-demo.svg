@@ -102,37 +102,37 @@
           fill="#514F42"/>
     
             <rect x="22.000" y="112"
-                  width="429.489"
+                  width="215.820"
                   height="16"
                   fill="#777568"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="451.489" y="112"
-                  width="60.379"
+            <rect x="237.820" y="112"
+                  width="138.946"
                   height="16"
                   fill="#B98275"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="511.869" y="112"
-                  width="26.970"
+            <rect x="376.766" y="112"
+                  width="83.434"
                   height="16"
                   fill="#B8A16C"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="538.839" y="112"
-                  width="11.267"
+            <rect x="460.200" y="112"
+                  width="42.620"
                   height="16"
                   fill="#E4D38D"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="550.105" y="112"
-                  width="10.361"
+            <rect x="502.820" y="112"
+                  width="34.780"
                   height="16"
                   fill="#F0E8C9"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="560.466" y="112"
-                  width="17.534"
+            <rect x="537.599" y="112"
+                  width="40.401"
                   height="16"
                   fill="#A7A084"
                   clip-path="url(#bar-clip)"/>
@@ -146,7 +146,7 @@
               font-family="monospace"
               font-size="11">
 
-          Dart 77.25%
+          Python 38.82%
 
         </text>
         
@@ -159,7 +159,7 @@
               font-family="monospace"
               font-size="11">
 
-          Python 10.86%
+          Dart 24.99%
 
         </text>
         
@@ -172,7 +172,7 @@
               font-family="monospace"
               font-size="11">
 
-          C++ 4.85%
+          C++ 15.01%
 
         </text>
         
@@ -185,7 +185,7 @@
               font-family="monospace"
               font-size="11">
 
-          CMake 2.03%
+          C 7.67%
 
         </text>
         
@@ -198,7 +198,7 @@
               font-family="monospace"
               font-size="11">
 
-          C 1.86%
+          JavaScript 6.26%
 
         </text>
         
@@ -211,7 +211,7 @@
               font-family="monospace"
               font-size="11">
 
-          Other 3.15%
+          Other 7.27%
 
         </text>
         

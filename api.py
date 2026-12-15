@@ -3,7 +3,9 @@ import os
 from urllib.request import Request, urlopen
 from urllib.parse import quote
 
+
 API_URL = "https://api.github.com"
+
 
 def get_json(url: str) -> dict | list:
     headers = {
@@ -23,6 +25,7 @@ def get_json(url: str) -> dict | list:
         return json.loads(
             response.read().decode("utf-8")
         )
+
 
 def get_repositories(username: str) -> list:
     repositories = []
@@ -51,6 +54,7 @@ def get_repositories(username: str) -> list:
         page += 1
 
     return repositories
+
 
 def get_languages(username: str) -> dict:
     repositories = get_repositories(username)

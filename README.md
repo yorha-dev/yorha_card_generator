@@ -26,6 +26,19 @@ For now only `Most Used Languages` is supported in dark and light theme versions
   </tr>
 </table>
 
+## Arguments
+
+These are the arguments supported by this project:
+
+  - **--username**: The GitHub user name used to get data from (required)
+```bash
+python generator.py --username yorha-dev
+``` 
+  - **--develop**: Flag used for development and tests, it uses fake data to build cards
+```bash
+python generator.py --username yorha-dev --develop
+```
+
 ## How to use
 
 <p align="center">

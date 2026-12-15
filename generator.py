@@ -1,7 +1,7 @@
 import argparse
 from urllib.error import HTTPError, URLError
 from api import get_languages
-from helpers import calculate_language_percentages
+from helpers import calculate_language_percentages, mock_language_percentages
 from renderer import render_languages_card
 from consts import THEMES
 
@@ -10,18 +10,34 @@ def parse_args():
         description="YoRHa Card Generator"
     )
 
-    parser.add_argument('--username',required=True)
+    parser.add_argument(
+        '--username',
+        required=True,
+        help="GitHub profile user name"
+    )
+
+    parser.add_argument(
+        '--develop',
+        nargs="?",
+        const=True,
+        default=False,
+        type=bool,
+        help="Use mock info to generate cards for development"
+    )
 
     return parser.parse_args()
 
-def generator(username: str) -> None:
+def generator(username: str, develop: bool) -> None:
     print("=" * 45)
     print(" PROFILE ANALYTICS")
     print("=" * 45)
 
     try:
         # Collect GitHub data
-        raw_languages = get_languages(username)
+        if not develop:
+            raw_languages = get_languages(username)
+        else:
+            raw_languages = mock_language_percentages()
 
         if not raw_languages:
             print("No language data found.")
@@ -87,4 +103,4 @@ def generator(username: str) -> None:
 if __name__ == "__main__":
     args = parse_args()
 
-    generator(args.username)
+    generator(args.username, args.develop)

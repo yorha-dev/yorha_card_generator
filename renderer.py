@@ -3,7 +3,9 @@ from math import ceil
 from xml.sax.saxutils import escape
 from consts import THEMES
 
+
 OUTPUT_DIR = Path("output")
+
 
 def render_languages_card(
     languages: list,
