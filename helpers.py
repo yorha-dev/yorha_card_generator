@@ -1,4 +1,4 @@
-from consts import CHIP_PALETTE, OTHER_COLOR
+from consts import CHIP_PALETTE
 
 
 def mock_language_percentages() -> dict:
@@ -57,7 +57,7 @@ def calculate_language_percentages(
             "name": "Other",
             "bytes": remaining,
             "percentage": (remaining / total) * 100,
-            "color": OTHER_COLOR
+            "color": CHIP_PALETTE[-1]
         })
 
     return result

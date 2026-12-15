@@ -1,30 +1,29 @@
 # Colors inspired by NieR: Automata Plug-in Chips.
 CHIP_PALETTE = [
-    "#777568",  # Graphite
-    "#B98275",  # Dust Rose
-    "#B8A16C",  # Muted Ochre
-    "#E4D38D",  # Pale Yellow
-    "#F0E8C9",  # Ivory
+    "#786D56",  # System Chip
+    "#BB8B6E",  # Attack Chip
+    "#BBAD89",  # Defense Chip
+    "#D5CD8D",  # Support Chip
+    "#D9D3C4",  # Hacking Chip
+    "#8F8B7C",  # No Chip
 ]
-
-OTHER_COLOR = "#A7A084"
 
 THEMES = {
     "light": {
-        "bg": "#C8C3AD",        # Background
-        "fg": "#454239",        # Main text
-        "secondary": "#746F5B", # Secondary text
-        "border": "#BAB5A1",    # Borders
-        "grid": "#BFBAA4",      # Background grid
-        "bar_bg": "#989583"     # Bar background
+        "bg": "#C4C0A4",        # Background
+        "fg": "#48453C",        # Main text
+        "secondary": "#625E50", # Secondary text
+        "border": "#47443B",    # Borders
+        "grid": "#B4B097",      # Background grid
+        "bar_bg": "#716F5F"     # Bar background
     },
 
     "dark": {
-        "bg": "#0D0A05",        # Background
-        "fg": "#EDE4DC",        # Main text
-        "secondary": "#B4AFA6", # Secondary text
-        "border": "#BAB5A1",    # Borders
-        "grid": "#2E2E26",      # Background grid
-        "bar_bg": "#2E2E26"     # Bar background
+        "bg": "#0D0E0A",        # Background
+        "fg": "#D7D7D7",        # Main text
+        "secondary": "#C7D4CB", # Secondary text
+        "border": "#1C1915",    # Borders
+        "grid": "#191510",      # Background grid
+        "bar_bg": "#2F2C26"     # Bar background
     }
 }
