@@ -11,24 +11,20 @@ OTHER_COLOR = "#A7A084"
 
 THEMES = {
     "light": {
-        "bg": "#D9D4B9",
-        "panel": "#E5E0C9",
-        "fg": "#36352E",
-        "secondary": "#696657",
-        "border": "#AAA58F",
-        "grid": "#BDB8A1",
-        "accent": "#77715F",
-        "bar_bg": "#C6C1A9"
+        "bg": "#C8C3AD",        # Background
+        "fg": "#454239",        # Main text
+        "secondary": "#746F5B", # Secondary text
+        "border": "#BAB5A1",    # Borders
+        "grid": "#BFBAA4",      # Background grid
+        "bar_bg": "#989583"     # Bar background
     },
 
     "dark": {
-        "bg": "#292923",
-        "panel": "#36352E",
-        "fg": "#E2DEC9",
-        "secondary": "#AAA58F",
-        "border": "#686657",
-        "grid": "#444339",
-        "accent": "#C0B58E",
-        "bar_bg": "#514F42"
+        "bg": "#0D0A05",        # Background
+        "fg": "#EDE4DC",        # Main text
+        "secondary": "#B4AFA6", # Secondary text
+        "border": "#BAB5A1",    # Borders
+        "grid": "#2E2E26",      # Background grid
+        "bar_bg": "#2E2E26"     # Bar background
     }
 }

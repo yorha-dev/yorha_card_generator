@@ -87,7 +87,7 @@ jobs:
         working-directory: generator
         # Use env variables [OPTIONAL]
         env:
-            GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
+            GITHUB_TOKEN: ${secrets.GITHUB_TOKEN}
         # Use --username and put your user name
         run: |
           python generator.py --username [YOUR_USER_NAME]

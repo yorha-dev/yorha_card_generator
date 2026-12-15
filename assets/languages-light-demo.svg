@@ -6,8 +6,8 @@
 
       
     <rect width="600" height="253"
-          fill="#D9D4B9"
-          stroke="#AAA58F"/>
+          fill="#C8C3AD"
+          stroke="#BAB5A1"/>
     
     <defs>
 
@@ -16,7 +16,7 @@
 
         <path d="M 18 0 L 0 0 0 18"
               fill="none"
-              stroke="#BDB8A1"
+              stroke="#BFBAA4"
               stroke-width="0.5"/>
 
       </pattern>
@@ -25,7 +25,7 @@
                patternUnits="userSpaceOnUse">
 
         <circle cx="1" cy="1" r="0.6"
-                fill="#696657"/>
+                fill="#746F5B"/>
 
       </pattern>
 
@@ -46,7 +46,7 @@
           fill="url(#dots)" opacity="0.12"/>
     
     <text x="22" y="19"
-          fill="#696657"
+          fill="#746F5B"
           font-family="monospace"
           font-size="9">
 
@@ -56,7 +56,7 @@
 
     <text x="578" y="19"
           text-anchor="end"
-          fill="#77715F"
+          fill="#454239"
           font-family="monospace"
           font-size="9">
 
@@ -66,10 +66,10 @@
     
     <line x1="22" y1="29"
           x2="578" y2="29"
-          stroke="#AAA58F"/>
+          stroke="#BAB5A1"/>
     
     <text x="22" y="61"
-          fill="#36352E"
+          fill="#454239"
           font-family="monospace"
           font-size="25"
           font-weight="bold">
@@ -79,7 +79,7 @@
     </text>
     
     <text x="22" y="91"
-          fill="#696657"
+          fill="#746F5B"
           font-family="monospace"
           font-size="9">
 
@@ -89,7 +89,7 @@
 
     <text x="578" y="91"
           text-anchor="end"
-          fill="#696657"
+          fill="#746F5B"
           font-family="monospace"
           font-size="9">
 
@@ -99,7 +99,7 @@
     
     <rect x="22" y="112"
           width="556" height="16"
-          fill="#C6C1A9"/>
+          fill="#989583"/>
     
             <rect x="22.000" y="112"
                   width="215.820"
@@ -142,7 +142,7 @@
               fill="#777568"/>
 
         <text x="40.0" y="158"
-              fill="#36352E"
+              fill="#454239"
               font-family="monospace"
               font-size="11">
 
@@ -155,7 +155,7 @@
               fill="#B98275"/>
 
         <text x="318.0" y="158"
-              fill="#36352E"
+              fill="#454239"
               font-family="monospace"
               font-size="11">
 
@@ -168,7 +168,7 @@
               fill="#B8A16C"/>
 
         <text x="40.0" y="185"
-              fill="#36352E"
+              fill="#454239"
               font-family="monospace"
               font-size="11">
 
@@ -181,7 +181,7 @@
               fill="#E4D38D"/>
 
         <text x="318.0" y="185"
-              fill="#36352E"
+              fill="#454239"
               font-family="monospace"
               font-size="11">
 
@@ -194,7 +194,7 @@
               fill="#F0E8C9"/>
 
         <text x="40.0" y="212"
-              fill="#36352E"
+              fill="#454239"
               font-family="monospace"
               font-size="11">
 
@@ -207,7 +207,7 @@
               fill="#A7A084"/>
 
         <text x="318.0" y="212"
-              fill="#36352E"
+              fill="#454239"
               font-family="monospace"
               font-size="11">
 
@@ -217,10 +217,10 @@
         
     <line x1="22" y1="223"
           x2="578" y2="223"
-          stroke="#AAA58F"/>
+          stroke="#BAB5A1"/>
 
     <text x="22" y="240"
-          fill="#77715F"
+          fill="#454239"
           font-family="monospace"
           font-size="9">
 
@@ -230,7 +230,7 @@
 
     <text x="578" y="240"
           text-anchor="end"
-          fill="#696657"
+          fill="#746F5B"
           font-family="monospace"
           font-size="9">
 

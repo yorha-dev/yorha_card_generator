@@ -94,7 +94,7 @@ def render_languages_card(
 
     <text x="{width-padding}" y="19"
           text-anchor="end"
-          fill="{theme['accent']}"
+          fill="{theme['fg']}"
           font-family="monospace"
           font-size="9">
 
@@ -226,7 +226,7 @@ def render_languages_card(
           stroke="{theme['border']}"/>
 
     <text x="{padding}" y="{footer_y}"
-          fill="{theme['accent']}"
+          fill="{theme['fg']}"
           font-family="monospace"
           font-size="9">
 
